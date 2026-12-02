@@ -1,7 +1,7 @@
 {
   "package_type": "inno_setup",
-  "version": "1.9.20",
-  "url": "https://github.com/theposterwala18-bot/agri-implement-book-updates/releases/download/v1.9.20/AgriImplementBooking_Setup_v1.9.20.exe",
-  "sha256": "567b4890125f88d96f79b18737d0cf93e7ed43b77b62d20e08accb08c5740b69",
+  "version": "1.9.21",
+  "url": "https://github.com/theposterwala18-bot/agri-implement-book-updates/releases/download/v1.9.21/AgriImplementBooking_Setup_v1.9.21.exe",
+  "sha256": "2ac5ff3231e11ab1adade16a3e7e987cecaa7dd2dc32fd7e8d3d5fb3c239e5e4",
   "notes": "Setup EXE updates: download, checksum verification and installation into your existing Agri folder."
 }
